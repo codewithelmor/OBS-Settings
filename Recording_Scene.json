@@ -84,7 +84,7 @@
             "id": "wasapi_input_capture",
             "versioned_id": "wasapi_input_capture",
             "settings": {
-                "device_id": "{0.0.1.00000000}.{f98565bf-2b97-4881-b095-50555e3b99af}",
+                "device_id": "{0.0.1.00000000}.{d1098d74-d1b9-4422-bd31-e241966f9dc2}",
                 "use_device_timing": true
             },
             "mixers": 255,
@@ -116,7 +116,7 @@
             "id": "wasapi_output_capture",
             "versioned_id": "wasapi_output_capture",
             "settings": {
-                "device_id": "{0.0.0.00000000}.{d7d8aa57-85fc-4cf5-afd7-a27c042bf360}"
+                "device_id": "{0.0.0.00000000}.{6dd2c2c8-15a9-49bd-a23c-4f1467ded3f1}"
             },
             "mixers": 255,
             "sync": 0,
@@ -316,7 +316,7 @@
                         "name": "Monitor 3 - No Taskbar",
                         "source_uuid": "9edc6c0c-4741-42f4-8c95-c2145de2e7c2",
                         "visible": false,
-                        "locked": false,
+                        "locked": true,
                         "rot": 0.0,
                         "scale_ref": {
                             "x": 1920.0,
@@ -371,7 +371,7 @@
                         "name": "Monitor 3",
                         "source_uuid": "c384967f-4e9d-4a15-863d-68a7c6b497f0",
                         "visible": false,
-                        "locked": false,
+                        "locked": true,
                         "rot": 0.0,
                         "scale_ref": {
                             "x": 1920.0,
@@ -426,7 +426,7 @@
                         "name": "Monitor 2 - No Taskbar",
                         "source_uuid": "c06a9e51-6346-41df-9b5d-ae57f73237ae",
                         "visible": false,
-                        "locked": false,
+                        "locked": true,
                         "rot": 0.0,
                         "scale_ref": {
                             "x": 1920.0,
@@ -480,8 +480,8 @@
                     {
                         "name": "Monitor 2",
                         "source_uuid": "a6151ab6-0bd9-464e-b741-576a1d59a094",
-                        "visible": false,
-                        "locked": false,
+                        "visible": true,
+                        "locked": true,
                         "rot": 0.0,
                         "scale_ref": {
                             "x": 1920.0,
@@ -536,7 +536,7 @@
                         "name": "Monitor 1 - No Taskbar",
                         "source_uuid": "3d1dc109-5bf1-4eff-b521-519eacbf3c9e",
                         "visible": false,
-                        "locked": false,
+                        "locked": true,
                         "rot": 0.0,
                         "scale_ref": {
                             "x": 1920.0,
@@ -591,7 +591,7 @@
                         "name": "Monitor 1",
                         "source_uuid": "99b48277-b031-4b71-9d78-ad3e4b90bc28",
                         "visible": false,
-                        "locked": false,
+                        "locked": true,
                         "rot": 0.0,
                         "scale_ref": {
                             "x": 1920.0,
@@ -646,7 +646,7 @@
                         "name": "Audio Input Capture",
                         "source_uuid": "01fea47d-6fc3-46dd-843f-eb35e12406b3",
                         "visible": true,
-                        "locked": false,
+                        "locked": true,
                         "rot": 0.0,
                         "scale_ref": {
                             "x": 1920.0,
@@ -701,7 +701,7 @@
                         "name": "Audio Output Capture",
                         "source_uuid": "06b450e6-7c1c-4555-92a8-41b90658f831",
                         "visible": true,
-                        "locked": false,
+                        "locked": true,
                         "rot": 0.0,
                         "scale_ref": {
                             "x": 1920.0,
