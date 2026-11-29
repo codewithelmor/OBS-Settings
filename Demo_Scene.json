@@ -74,13 +74,13 @@
     "version": 2,
     "sources": [
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Audio Input Capture",
             "uuid": "bd95b71c-58a2-49a3-96e8-8d5269f2337d",
             "id": "wasapi_input_capture",
             "versioned_id": "wasapi_input_capture",
             "settings": {
-                "device_id": "{0.0.1.00000000}.{f98565bf-2b97-4881-b095-50555e3b99af}",
+                "device_id": "{0.0.1.00000000}.{4d614845-3086-4c7b-881b-c0d5389d1eea}",
                 "use_device_timing": true
             },
             "mixers": 255,
@@ -97,22 +97,25 @@
             "hotkeys": {
                 "libobs.mute": [],
                 "libobs.unmute": [],
+                "libobs.monitor-on": [],
+                "libobs.monitor-off": [],
                 "libobs.push-to-mute": [],
                 "libobs.push-to-talk": []
             },
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 2,
+            "monitoring_enabled": true,
             "private_settings": {}
         },
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Audio Output Capture",
             "uuid": "c29ee18b-a851-4c2e-b64a-a201f8532d3f",
             "id": "wasapi_output_capture",
             "versioned_id": "wasapi_output_capture",
             "settings": {
-                "device_id": "{0.0.0.00000000}.{d7d8aa57-85fc-4cf5-afd7-a27c042bf360}"
+                "device_id": "{0.0.0.00000000}.{6a56abbe-3221-4d50-a6a5-866d72f27020}"
             },
             "mixers": 255,
             "sync": 0,
@@ -128,16 +131,19 @@
             "hotkeys": {
                 "libobs.mute": [],
                 "libobs.unmute": [],
+                "libobs.monitor-on": [],
+                "libobs.monitor-off": [],
                 "libobs.push-to-mute": [],
                 "libobs.push-to-talk": []
             },
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 2,
+            "monitoring_enabled": true,
             "private_settings": {}
         },
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Demo Scene",
             "uuid": "9b9210b5-9e69-4033-8e39-96e66e3ee925",
             "id": "scene",
@@ -277,20 +283,20 @@
                         "id": 3,
                         "group_item_backup": false,
                         "pos": {
-                            "x": 1505.0,
-                            "y": 765.0
+                            "x": 1501.0,
+                            "y": 765.5
                         },
                         "pos_rel": {
-                            "x": 1.0092592239379883,
-                            "y": 0.4166666269302368
+                            "x": 1.0018517971038818,
+                            "y": 0.4175926446914673
                         },
                         "scale": {
-                            "x": 0.3687500059604645,
-                            "y": 0.36944442987442017
+                            "x": 0.24895833432674408,
+                            "y": 0.2490740716457367
                         },
                         "scale_rel": {
-                            "x": 0.3687500059604645,
-                            "y": 0.36944442987442017
+                            "x": 0.24895833432674408,
+                            "y": 0.2490740716457367
                         },
                         "bounds": {
                             "x": 0.0,
@@ -507,11 +513,12 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
             "private_settings": {}
         },
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Display Capture",
             "uuid": "3513d549-b66d-486d-853d-8b78419847ed",
             "id": "monitor_capture",
@@ -535,10 +542,11 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {}
         },
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Display Capture - No Taskbar",
             "uuid": "127689d6-5a7e-475b-9e9e-9e0c192d4949",
             "id": "monitor_capture",
@@ -562,16 +570,17 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {}
         },
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Neon",
             "uuid": "7ada13d4-d489-4f18-b11c-ed7bab05c633",
             "id": "image_source",
             "versioned_id": "image_source",
             "settings": {
-                "file": "C:/Users/elmorc/Videos/OBS Settings/Demo_Profile/pngtree-modern-neon-circle-frame-design-png-image_6554572.png"
+                "file": "C:/Users/elmorc/Videos/OBS-Settings/Demo_Profile/pngtree-modern-neon-circle-frame-design-png-image_6554572.png"
             },
             "mixers": 0,
             "sync": 0,
@@ -588,17 +597,18 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {}
         },
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Video Capture Device",
             "uuid": "d9442e7f-bae9-4a59-8bd0-bec6d3b73af2",
             "id": "dshow_input",
             "versioned_id": "dshow_input",
             "settings": {
-                "last_video_device_id": "VCam Camera:\\\\?\\root#22image#220000#22{65e8773d-8f56-11d0-a3b9-00a0c9223196}\\global",
-                "video_device_id": "VCam Camera:\\\\?\\root#22image#220000#22{65e8773d-8f56-11d0-a3b9-00a0c9223196}\\global"
+                "video_device_id": "Rapoo Camera:\\\\?\\usb#22vid_0c45&pid_0415&mi_00#229&19dcab1e&0&0000#22{65e8773d-8f56-11d0-a3b9-00a0c9223196}\\global",
+                "last_video_device_id": "Rapoo Camera:\\\\?\\usb#22vid_0c45&pid_0415&mi_00#229&19dcab1e&0&0000#22{65e8773d-8f56-11d0-a3b9-00a0c9223196}\\global"
             },
             "mixers": 255,
             "sync": 0,
@@ -614,22 +624,25 @@
             "hotkeys": {
                 "libobs.mute": [],
                 "libobs.unmute": [],
+                "libobs.monitor-on": [],
+                "libobs.monitor-off": [],
                 "libobs.push-to-mute": [],
                 "libobs.push-to-talk": []
             },
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {},
             "filters": [
                 {
-                    "prev_ver": 537001986,
+                    "prev_ver": 553648131,
                     "name": "Image Mask/Blend",
                     "uuid": "74a1cdc0-7584-41da-86a3-f47974371f42",
                     "id": "mask_filter",
                     "versioned_id": "mask_filter_v2",
                     "settings": {
-                        "image_path": "C:/Users/elmorc/Videos/OBS Settings/Demo_Profile/circ_mask.png"
+                        "image_path": "C:/Users/elmorc/Videos/OBS-Settings/Demo_Profile/circ_mask.png"
                     },
                     "mixers": 0,
                     "sync": 0,
@@ -646,6 +659,37 @@
                     "deinterlace_mode": 0,
                     "deinterlace_field_order": 0,
                     "monitoring_type": 0,
+                    "monitoring_enabled": false,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 553648131,
+                    "name": "AI_remove_bg",
+                    "uuid": "1b630c03-34fb-4526-bd40-a07c508ba2f7",
+                    "id": "AI_remove_bg",
+                    "versioned_id": "AI_remove_bg",
+                    "settings": {
+                        "blurbgbool": false,
+                        "setbg": true,
+                        "videobg": false,
+                        "setcolor": false
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "monitoring_enabled": false,
                     "private_settings": {}
                 }
             ]

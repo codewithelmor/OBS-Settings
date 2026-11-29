@@ -78,13 +78,13 @@
     "version": 2,
     "sources": [
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Audio Input Capture",
             "uuid": "01fea47d-6fc3-46dd-843f-eb35e12406b3",
             "id": "wasapi_input_capture",
             "versioned_id": "wasapi_input_capture",
             "settings": {
-                "device_id": "{0.0.1.00000000}.{d1098d74-d1b9-4422-bd31-e241966f9dc2}",
+                "device_id": "{0.0.1.00000000}.{4d614845-3086-4c7b-881b-c0d5389d1eea}",
                 "use_device_timing": true
             },
             "mixers": 255,
@@ -101,22 +101,25 @@
             "hotkeys": {
                 "libobs.mute": [],
                 "libobs.unmute": [],
+                "libobs.monitor-on": [],
+                "libobs.monitor-off": [],
                 "libobs.push-to-mute": [],
                 "libobs.push-to-talk": []
             },
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 2,
+            "monitoring_enabled": true,
             "private_settings": {}
         },
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Audio Output Capture",
             "uuid": "06b450e6-7c1c-4555-92a8-41b90658f831",
             "id": "wasapi_output_capture",
             "versioned_id": "wasapi_output_capture",
             "settings": {
-                "device_id": "{0.0.0.00000000}.{6dd2c2c8-15a9-49bd-a23c-4f1467ded3f1}"
+                "device_id": "{0.0.0.00000000}.{6a56abbe-3221-4d50-a6a5-866d72f27020}"
             },
             "mixers": 255,
             "sync": 0,
@@ -132,16 +135,19 @@
             "hotkeys": {
                 "libobs.mute": [],
                 "libobs.unmute": [],
+                "libobs.monitor-on": [],
+                "libobs.monitor-off": [],
                 "libobs.push-to-mute": [],
                 "libobs.push-to-talk": []
             },
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 2,
+            "monitoring_enabled": true,
             "private_settings": {}
         },
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Monitor 1",
             "uuid": "99b48277-b031-4b71-9d78-ad3e4b90bc28",
             "id": "monitor_capture",
@@ -165,10 +171,11 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {}
         },
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Monitor 1 - No Taskbar",
             "uuid": "3d1dc109-5bf1-4eff-b521-519eacbf3c9e",
             "id": "monitor_capture",
@@ -192,10 +199,11 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {}
         },
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Monitor 2",
             "uuid": "a6151ab6-0bd9-464e-b741-576a1d59a094",
             "id": "monitor_capture",
@@ -219,10 +227,11 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {}
         },
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Monitor 2 - No Taskbar",
             "uuid": "c06a9e51-6346-41df-9b5d-ae57f73237ae",
             "id": "monitor_capture",
@@ -246,10 +255,11 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {}
         },
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Monitor 3",
             "uuid": "c384967f-4e9d-4a15-863d-68a7c6b497f0",
             "id": "monitor_capture",
@@ -273,10 +283,11 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {}
         },
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Monitor 3 - No Taskbar",
             "uuid": "9edc6c0c-4741-42f4-8c95-c2145de2e7c2",
             "id": "monitor_capture",
@@ -300,10 +311,11 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {}
         },
         {
-            "prev_ver": 537001986,
+            "prev_ver": 553648131,
             "name": "Recording Scene",
             "uuid": "7fea37cb-f1c3-4bc7-9064-96a0fa70ac81",
             "id": "scene",
@@ -787,6 +799,7 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
             "private_settings": {}
         }
